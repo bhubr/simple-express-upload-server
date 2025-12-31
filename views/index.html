@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        width: 320px;
+        margin: 0 auto;
+      }
+      form {
+        margin-top: 40px;
+        font-size: 1.5%;
+        text-align: center;
+      }
+      form > div {
+        margin-bottom: 20px;
+      }
+      label {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="/file" method="post" enctype="multipart/form-data">
+      <div>
+        <label for="file">
+          <input type="file" id="file" name="file">
+        </label>
+      </div>
+      <div>
+        <button type="submit">Send</button>
+      </div>
+    </form>
+
+    <!-- FILES -->
+  </body>
+</html>
